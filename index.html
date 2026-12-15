@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mulher+ · Links</title>
+<meta name="description" content="Mulher+: acolhimento, informação e uma rede de voluntárias para mulheres em situação de violência. Vídeo de demonstração, código, slides e equipe.">
+<meta name="theme-color" content="#4d1ea3">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="Mulher+ · Links">
+<meta property="og:description" content="Vídeo de demonstração, código, slides e a equipe do Mulher+.">
+<meta property="og:image" content="https://andrecornely.github.io/mulher-mais-links/capa-video.jpg">
+<meta property="og:url" content="https://andrecornely.github.io/mulher-mais-links/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500..700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#f4effc,#160f29);--card:light-dark(#fdfcff,#231940);--ink:light-dark(#24212b,#f3eefc);
+  --soft:light-dark(#5b5566,#c9bfe0);--roxo:light-dark(#4d1ea3,#a68fd1);--roxo-forte:#4d1ea3;
+  --linha:light-dark(#e4daf6,#362a5c);--rosa:#eaaac9;--icone:light-dark(#efe7fc,#30235a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:560px;margin:0 auto;padding:40px 18px 32px}
+h1,h2,h3{font-family:'Instrument Sans',Inter,sans-serif;line-height:1.1;margin:0}
+.topo{text-align:center;margin-bottom:26px}
+.marca{width:96px;height:96px;margin:0 auto 16px;border-radius:26px;background:var(--roxo-forte);display:grid;place-items:center;box-shadow:0 10px 28px rgba(77,30,163,.28)}
+.marca svg{width:52px;height:52px}
+.topo h1{font-size:40px;font-weight:700;letter-spacing:-.5px}
+.topo p{margin:8px auto 0;color:var(--soft);max-width:420px}
+.video{background:var(--card);border:1px solid var(--linha);border-radius:22px;overflow:hidden;margin-bottom:14px}
+.video button{all:unset;cursor:pointer;display:block;position:relative;width:100%;aspect-ratio:16/9;background:#1a1230}
+.video button:focus-visible{outline:3px solid var(--rosa);outline-offset:-3px}
+.video img{width:100%;height:100%;object-fit:cover;display:block;opacity:.92}
+.play{position:absolute;inset:0;display:grid;place-items:center}
+.play span{width:76px;height:76px;border-radius:50%;background:var(--roxo-forte);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.play svg{width:30px;height:30px;margin-left:5px}
+.video video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+.video .leg{padding:14px 18px}
+.video h2{font-size:19px}
+.video small{display:block;margin-top:4px;color:var(--soft);font-size:14px}
+.links{display:grid;gap:12px;list-style:none;margin:0;padding:0}
+.item{display:flex;align-items:center;gap:16px;padding:16px 18px;min-height:76px;border-radius:18px;background:var(--card);border:1px solid var(--linha);color:inherit;text-decoration:none;width:100%;font:inherit;text-align:left;cursor:pointer}
+.item:hover{border-color:var(--roxo)}
+.item:focus-visible{outline:3px solid var(--roxo);outline-offset:2px}
+.ic{flex:none;width:46px;height:46px;border-radius:13px;background:var(--icone);color:var(--roxo);display:grid;place-items:center}
+.ic svg{width:24px;height:24px}
+.tx{flex:1}
+.tx b{display:block;font-family:'Instrument Sans',Inter,sans-serif;font-size:18px;font-weight:600}
+.tx span{color:var(--soft);font-size:14px}
+.seta{flex:none;color:var(--soft)}
+.destaque{background:var(--roxo-forte);border-color:var(--roxo-forte);color:#fbf9ff}
+.destaque .ic{background:rgba(255,255,255,.16);color:#fbf9ff}
+.destaque .tx span,.destaque .seta{color:#ddd2f5}
+.fotos{display:flex;margin-right:4px}
+.fotos img{width:34px;height:34px;border-radius:50%;object-fit:cover;border:2px solid var(--roxo-forte);margin-left:-10px}
+.emerg{margin-top:22px;padding:18px;border-radius:18px;background:var(--card);border:1px solid var(--linha)}
+.emerg h3{font-size:16px;color:var(--roxo);margin-bottom:10px}
+.emerg ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.emerg li{display:flex;gap:14px;align-items:baseline}
+.emerg a{font-family:'Instrument Sans',Inter,sans-serif;font-weight:700;font-size:22px;color:var(--roxo);text-decoration:none;min-width:48px}
+footer{text-align:center;color:var(--soft);font-size:14px;margin-top:26px}
+dialog{border:0;padding:0;border-radius:24px;background:var(--card);color:var(--ink);width:min(480px,calc(100% - 28px));box-shadow:0 24px 60px rgba(20,10,40,.4)}
+dialog::backdrop{background:rgba(22,15,41,.6)}
+.dl{padding:24px 22px 22px}
+.dl header{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.dl h2{font-size:26px}
+.dl>p{color:var(--soft);margin:0 0 16px}
+.fechar{all:unset;cursor:pointer;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:var(--soft)}
+.fechar:focus-visible{outline:3px solid var(--roxo)}
+.pessoa{display:flex;gap:16px;align-items:center;padding:14px;border-radius:18px;border:1px solid var(--linha);margin-top:10px;text-decoration:none;color:inherit}
+.pessoa:hover{border-color:var(--roxo)}
+.pessoa img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--rosa)}
+.pessoa b{display:block;font-family:'Instrument Sans',Inter,sans-serif;font-size:18px}
+.pessoa .area{display:inline-block;margin:2px 0 4px;font-size:13px;font-weight:600;color:var(--roxo);background:var(--icone);padding:2px 10px;border-radius:99px}
+.pessoa small{display:block;color:var(--soft);font-size:14px}
+@media (prefers-reduced-motion:no-preference){.item{transition:border-color .15s}}
+</style>
+</head>
+<body>
+<main>
+  <header class="topo">
+    <div class="marca" aria-hidden="true">
+      <svg viewBox="-75 0 390 390"><g fill="#fbf9ff"><path fill-rule="evenodd" d="M120 6a115 115 0 1 1 0 230a115 115 0 1 1 0-230zm0 45a70 70 0 1 0 0 140a70 70 0 1 0 0-140z"/><rect x="97" y="225" width="46" height="160"/><rect x="54.5" y="293" width="131" height="46"/></g></svg>
+    </div>
+    <h1>Mulher+</h1>
+    <p>Acolhimento, informação e uma rede de voluntárias para mulheres em situação de violência.</p>
+  </header>
+
+  <section class="video" id="video" aria-label="Vídeo de demonstração">
+    <button type="button" id="tocar" aria-label="Assistir ao vídeo de demonstração do site">
+      <img src="capa-video.jpg" alt="Página inicial do Mulher+ com o título Você não está sozinha">
+      <span class="play"><span><svg viewBox="0 0 24 24" fill="#fbf9ff"><path d="M6 4l14 8-14 8z"/></svg></span></span>
+    </button>
+    <div class="leg"><h2>Vídeo de demonstração</h2><small>2 min · o site funcionando</small></div>
+  </section>
+
+  <ul class="links">
+    <li><a class="item" href="apresentacao.pdf" target="_blank" rel="noopener" id="link-slides">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v4M8 20h8"/></svg></span>
+      <span class="tx"><b>Slides da apresentação</b><span>O problema, a proposta e o roadmap</span></span>
+      <svg class="seta" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg>
+    </a></li>
+    <li><button class="item destaque" type="button" id="abrir-equipe">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.4 3.4-5.5 6.5-5.5s5.7 2.1 6.5 5.5"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18.5 14.8c1.6.8 2.6 2.6 3 5.2"/></svg></span>
+      <span class="tx"><b>Equipe &amp; LinkedIns</b><span>Conheça quem fez o Mulher+</span></span>
+      <span class="fotos" aria-hidden="true"><img src="andre.jpg" alt=""><img src="carina.jpg" alt=""><img src="maria.jpg" alt=""></span>
+    </button></li>
+  </ul>
+
+  <aside class="emerg" aria-label="Em caso de emergência">
+    <h3>Em caso de emergência</h3>
+    <ul>
+      <li><a href="tel:180">180</a><span>Central de Atendimento à Mulher · 24 horas, gratuita</span></li>
+      <li><a href="tel:190">190</a><span>Polícia Militar</span></li>
+    </ul>
+  </aside>
+
+  <footer>Feito pela equipe Mulher+ · 2026</footer>
+</main>
+
+<dialog id="equipe" aria-labelledby="equipe-titulo">
+  <div class="dl">
+    <header><h2 id="equipe-titulo">Nossa equipe</h2>
+      <button class="fechar" type="button" id="fechar" aria-label="Fechar"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+    <p>Toque em uma pessoa para abrir o LinkedIn.</p>
+    <div id="pessoas"></div>
+  </div>
+</dialog>
+
+<script>
+{
+  const equipe = [
+    { nome: 'André Cornely', area: 'Front-end', foto: 'andre.jpg', url: 'https://www.linkedin.com/in/andrecornely/' },
+    { nome: 'Carina Backes', area: 'Back-end', foto: 'carina.jpg', url: 'https://www.linkedin.com/in/carina-backes-317617164/' },
+    { nome: 'Maria Clara Bicca Viana', area: 'Dados', foto: 'maria.jpg', url: 'https://www.linkedin.com/in/maria-clara-bicca-viana/' },
+  ];
+  document.getElementById('pessoas').innerHTML = equipe.map((p) => `
+    <a class="pessoa" href="${p.url}" target="_blank" rel="noopener">
+      <img src="${p.foto}" alt="Foto de ${p.nome}">
+      <span><b>${p.nome}</b><span class="area">${p.area}</span><small>Ver perfil no LinkedIn</small></span>
+    </a>`).join('');
+
+  const dlg = document.getElementById('equipe');
+  document.getElementById('abrir-equipe').addEventListener('click', () => dlg.showModal());
+  document.getElementById('fechar').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+
+  document.getElementById('tocar').addEventListener('click', () => {
+    const v = document.createElement('video');
+    v.src = 'demo.mp4';
+    v.controls = true;
+    v.playsInline = true;
+    v.poster = 'capa-video.jpg';
+    v.setAttribute('aria-label', 'Vídeo de demonstração do site Mulher+');
+    document.getElementById('tocar').replaceWith(v);
+    v.play().catch(() => {});
+  });
+  if (location.hash === '#video') document.getElementById('video').scrollIntoView();
+}
+</script>
+</body>
+</html>
